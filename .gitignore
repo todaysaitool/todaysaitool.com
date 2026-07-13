@@ -1,0 +1,6 @@
+.git/
+wrangler.jsonc
+.wrangler/
+content/
+publish.sh
+*.md
